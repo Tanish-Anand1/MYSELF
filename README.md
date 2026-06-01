@@ -116,13 +116,7 @@ Fueled by    →  chai · deadlines · the audacity of being from kanpur
 
 ---
 
-## github activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tanish-Anand1&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=888888)
-
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=Tanish-Anand1&theme=dark&hide_border=true&background=0d1117&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=888888&sideLabels=888888&dates=888888)
-
----
 
 ## the kanpur thing 🗺️
 
